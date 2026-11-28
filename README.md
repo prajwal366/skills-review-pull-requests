@@ -1,3 +1,5 @@
+I have worked on this skills and its great to work on this.  I have seen that , we will have the request to pull to main branch if developer works on a feature branch ,after the completion of code  and he will then create a pull request to main branch. i have understood the things how the pull request happened ? 
+
 <div align="center">
 
 # 🎉 Congratulations prajwal366! 🎉
